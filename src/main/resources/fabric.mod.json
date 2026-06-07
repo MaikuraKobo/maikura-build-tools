@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "maikurabuildtools",
+  "version": "${version}",
+  "name": "Maikura Build Tools",
+  "description": "舞倉工房の建築支援ツールセット。建築調整、光源管理、暗視、時空操作、アウトライン式マーカーをサバイバルで利用できます。",
+  "authors": [
+    "舞倉工房 / MAIKURA KOBO"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/maikurabuildtools/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "jp.exnakamura.maikurabuildtools.MaikuraBuildToolsMod"
+    ],
+    "client": [
+      "jp.exnakamura.maikurabuildtools.MaikuraBuildToolsClient"
+    ],
+    "modmenu": [
+      "jp.exnakamura.maikurabuildtools.MaikuraBuildToolsModMenu"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "maikurabuildtools.mixins.json"
+  ],
+  "recommends": {
+    "modmenu": "*"
+  }
+}

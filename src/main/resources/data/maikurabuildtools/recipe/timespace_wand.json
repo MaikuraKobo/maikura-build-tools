@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "ENE",
+    " B "
+  ],
+  "key": {
+    "C": "minecraft:clock",
+    "E": "minecraft:ender_eye",
+    "N": "minecraft:netherite_scrap",
+    "B": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "maikurabuildtools:timespace_wand",
+    "count": 1,
+    "components": {
+      "minecraft:lore": [
+        {
+          "translate": "tooltip.maikurabuildtools.timespace_wand.1",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "tooltip.maikurabuildtools.timespace_wand.2",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ]
+    }
+  }
+}

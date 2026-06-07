@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "RNR",
+    " B "
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "R": "minecraft:redstone_block",
+    "N": "minecraft:netherite_scrap",
+    "B": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "maikurabuildtools:building_wand",
+    "count": 1,
+    "components": {
+      "minecraft:lore": [
+        {
+          "translate": "tooltip.maikurabuildtools.building_wand.1",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "tooltip.maikurabuildtools.building_wand.2",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ]
+    }
+  }
+}

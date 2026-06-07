@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "ANA",
+    " B "
+  ],
+  "key": {
+    "G": "minecraft:glowstone",
+    "A": "minecraft:amethyst_shard",
+    "N": "minecraft:netherite_scrap",
+    "B": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "maikurabuildtools:luminous_wand",
+    "count": 1,
+    "components": {
+      "minecraft:lore": [
+        {
+          "translate": "tooltip.maikurabuildtools.luminous_wand.1",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "tooltip.maikurabuildtools.luminous_wand.2",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ]
+    }
+  }
+}
